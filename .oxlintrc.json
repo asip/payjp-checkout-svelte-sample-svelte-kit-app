@@ -1,11 +1,7 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": [
-    "typescript"
-  ],
-  "jsPlugins": [
-    "eslint-plugin-svelte"
-  ],
+  "plugins": ["typescript"],
+  "jsPlugins": ["eslint-plugin-svelte"],
   "categories": {
     "correctness": "off"
   },
@@ -84,6 +80,7 @@
     "no-unused-labels": "error",
     "no-unused-private-class-members": "error",
     "no-unused-vars": "error",
+    "no-useless-assignment": "error",
     "no-useless-backreference": "error",
     "no-useless-catch": "error",
     "no-useless-escape": "error",
@@ -151,12 +148,7 @@
   },
   "overrides": [
     {
-      "files": [
-        "**/*.ts",
-        "**/*.tsx",
-        "**/*.mts",
-        "**/*.cts"
-      ],
+      "files": ["**/*.ts", "**/*.tsx", "**/*.mts", "**/*.cts"],
       "rules": {
         "constructor-super": "off",
         "getter-return": "off",
@@ -181,17 +173,12 @@
       }
     },
     {
-      "files": [
-        "*.svelte",
-        "**/*.svelte"
-      ],
+      "files": ["*.svelte", "**/*.svelte"],
       "rules": {
         "no-inner-declarations": "off",
         "no-self-assign": "off"
       },
-      "jsPlugins": [
-        "eslint-plugin-svelte"
-      ]
+      "jsPlugins": ["eslint-plugin-svelte"]
     }
   ]
 }
